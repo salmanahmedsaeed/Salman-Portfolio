@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Salman Ahmed | Creative UI/UX Designer</title>
+<meta name="description" content="Selected UI/UX and product design work by Salman Ahmed, a creative designer turning ideas into intuitive digital experiences.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Google+Sans+Flex:wght@400..700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#fff;--soft:#F8F9FA;--ink:#111827;--text:#4B5563;--line:#E5E7EB;--accent:#2563EB;--r:16px;--font:'Google Sans Flex','Google Sans',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px;-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--text);font:400 1rem/1.65 var(--font);-webkit-font-smoothing:antialiased}
+h1,h2,h3,h4{font-family:var(--font);color:var(--ink);font-weight:700;overflow-wrap:break-word}
+h1{font-size:clamp(2.4rem,5.6vw,4.75rem);line-height:1.06;letter-spacing:-.035em;text-wrap:balance}
+h1 span,.head h2 span,.brand span{color:var(--accent)}
+h2{font-size:clamp(1.9rem,3.6vw,2.75rem);line-height:1.12;letter-spacing:-.03em}
+h3{font-size:1.25rem;line-height:1.3;letter-spacing:-.015em}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.wrap{width:min(1160px,100% - 40px);margin-inline:auto}
+section{padding:104px 0;content-visibility:auto;contain-intrinsic-size:auto 700px}
+.soft{background:var(--soft)}
+.head{max-width:620px;margin-bottom:48px}
+.head p{margin-top:12px;font-size:1.075rem}
+.head.sm{margin-bottom:28px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;border:1px solid var(--line);border-radius:99px;background:var(--bg);color:var(--ink);font:600 .95rem/1 var(--font);cursor:pointer;transition:transform .2s,border-color .2s,background .2s}
+.btn:hover{transform:translateY(-1px);border-color:var(--ink)}
+.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+.primary:hover{background:#1D4ED8;border-color:#1D4ED8}
+header{position:sticky;top:0;z-index:100;background:rgba(255,255,255,.8);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+nav{display:flex;align-items:center;justify-content:space-between;height:70px}
+.brand{font-weight:700;color:var(--ink);font-size:1.15rem;letter-spacing:-.02em}
+.links{display:flex;gap:30px;list-style:none;font-size:.95rem;font-weight:500}
+.links a{transition:color .2s}
+.links a:hover,.links a.active{color:var(--accent)}
+#menu{display:none}
+.herowrap{position:relative;overflow:hidden;border-bottom:1px solid var(--line)}
+.art{position:absolute;inset:0;width:100%;height:100%;opacity:.14;pointer-events:none}
+.hero{position:relative;display:flex;flex-direction:column;align-items:center;text-align:center;gap:28px;padding:112px 0 104px}
+.badge{display:inline-flex;align-items:center;gap:10px;border:1px solid var(--line);background:var(--bg);border-radius:99px;padding:7px 16px;font-size:.875rem;font-weight:500;color:var(--ink)}
+.badge::before{content:"";width:8px;height:8px;border-radius:50%;background:#16A34A}
+.lead{max-width:660px;font-size:1.15rem}
+.actions{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:8px}
+.ico{width:48px;padding:0}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:56px 32px}
+.preview{position:relative;display:block;width:100%;height:420px;overflow:hidden;border:1px solid var(--line);border-radius:var(--r);background:var(--soft);cursor:zoom-in}
+.preview img{position:absolute;top:0;left:0;width:100%;height:auto;transform:translateY(0);transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
+.preview:hover img,.preview:focus-visible img{transform:translateY(min(0px,calc(418px - 100%)));transition:transform 7s linear}
+.pill{position:absolute;bottom:16px;left:50%;translate:-50% 0;white-space:nowrap;background:rgba(17,24,39,.88);color:#fff;border-radius:99px;padding:7px 14px;font-size:.8rem}
+.card h3{font-size:1.4rem;margin:20px 0 6px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin-top:14px}
+.tags li{border:1px solid var(--line);background:var(--soft);border-radius:99px;padding:4px 12px;font-size:.85rem;color:var(--ink)}
+.soft .tags li{background:var(--bg)}
+.quotes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.quote{display:flex;flex-direction:column;justify-content:space-between;gap:28px;background:var(--bg);border:1px solid var(--line);border-radius:var(--r);padding:32px}
+.quote p{color:var(--ink);font-size:1.05rem;line-height:1.6}
+.quote figcaption{display:flex;align-items:center;gap:14px}
+.quote strong{display:block;color:var(--ink);font-size:.95rem}
+.quote small{display:block;font-size:.85rem}
+.av{display:grid;place-items:center;flex:none;width:44px;height:44px;border-radius:50%;background:var(--accent);color:#fff;font-size:.85rem;font-weight:700}
+.row{display:grid;grid-template-columns:200px 1fr;gap:24px;padding:32px 0;border-top:1px solid var(--line)}
+.row h3{margin-bottom:2px}.co{font-size:.95rem;font-weight:500;color:var(--accent)}.item .co{margin-bottom:8px}.row .co{margin-bottom:6px}.row li+li{margin-top:4px}.item li+li{margin-top:4px}.item ul{padding-left:18px}
+.row ul{padding-left:18px;margin-top:8px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:48px 32px}
+.two>div{min-width:0}
+.two h3{margin-bottom:14px}
+.item{border-top:1px solid var(--line);padding:24px 0}
+.item h3{margin-bottom:4px}
+.icons{display:grid;grid-template-columns:repeat(4,72px);gap:12px;list-style:none}
+.icons li{position:relative;display:grid;place-items:center;width:72px;height:72px;border:1px solid var(--line);border-radius:16px;background:var(--soft);font-size:.7rem;text-align:center}
+.icons li:hover::after,.icons li:focus::after{content:attr(data-name);position:absolute;bottom:calc(100% + 6px);left:50%;translate:-50% 0;width:max-content;max-width:140px;background:var(--ink);color:#fff;border-radius:8px;padding:4px 8px;font-size:.75rem;z-index:2}
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:48px;background:var(--ink);color:#D1D5DB;border-radius:24px;padding:clamp(28px,5vw,64px)}
+.contact>div{min-width:0}
+.contact h2{color:#fff;margin-bottom:16px;font-size:clamp(1.8rem,3vw,2.4rem)}
+.email{margin:24px 0 12px;color:#fff;font-weight:600;overflow-wrap:anywhere}
+form{display:grid;gap:14px}
+label{display:grid;gap:4px;font-size:.9rem}
+input,textarea{width:100%;font:inherit;color:#fff;background:#1F2937;border:1px solid #4B5563;border-radius:10px;padding:12px}
+footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;padding:36px 0;font-size:.9rem;border-top:1px solid var(--line)}
+.social{display:flex;gap:24px;font-weight:500}
+.social a:hover{color:var(--accent)}
+.toast{position:fixed;bottom:24px;left:50%;z-index:10000;translate:-50% 0;background:var(--accent);color:#fff;padding:10px 20px;border-radius:99px;opacity:0;pointer-events:none;transition:opacity .25s}
+.toast.show{opacity:1}
+.box{position:fixed;inset:0;z-index:9999;display:flex;flex-direction:column;background:rgba(10,14,23,.93)}
+.box[hidden]{display:none}
+.bar{display:flex;align-items:center;gap:10px;padding:12px 20px;background:var(--bg)}
+.bar h4{margin-right:auto;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bar .btn{min-height:38px;padding:0 14px;white-space:nowrap}
+.scroll{flex:1;overflow:auto;overscroll-behavior:contain;padding:24px}
+.scroll img{width:100%;max-width:1200px;margin:0 auto;background:#fff}
+.f1{animation:float 7s ease-in-out infinite alternate}
+.f2{animation:float 9s ease-in-out -4s infinite alternate-reverse}
+.f3{animation:drift 6s ease-in-out infinite alternate}
+.flow{stroke-dasharray:12 10;animation:flow 2.5s linear infinite}
+@keyframes float{from{translate:0 -18px}to{translate:12px 22px}}
+@keyframes drift{from{translate:-30px 10px}to{translate:40px -25px}}
+@keyframes flow{to{stroke-dashoffset:-44}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.art *{animation:none!important}.preview img,.preview:hover img,.preview:focus-visible img{transition:none;transform:none}}
+.quotes.one{grid-template-columns:minmax(0,820px)}.quotes.one .quote p{font-size:1.25rem;line-height:1.55}.quotes.one .quote{padding:40px}
+@media(max-width:980px){.quotes{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:820px){
+ #menu{display:inline-flex}
+ .links{display:none;position:absolute;top:70px;left:0;right:0;flex-direction:column;gap:0;background:var(--bg);border-bottom:1px solid var(--line);padding:8px 20px}
+ .links.open{display:flex}
+ .links a{display:block;padding:12px 0}
+ .cta{display:none}
+ .grid,.two,.contact{grid-template-columns:minmax(0,1fr)}
+ .hero{padding:72px 0 64px;gap:22px}
+ .row{grid-template-columns:1fr;gap:8px}
+ section{padding:72px 0}
+ .head{margin-bottom:36px}
+ .preview{height:340px}
+ .scroll{padding:10px}
+}
+</style>
+</head>
+<body>
+
+<header>
+ <nav class="wrap" aria-label="Main">
+  <a class="brand" href="#top">Salman <span>Ahmed</span></a>
+  <ul class="links" id="links">
+   <li><a href="#about">About</a></li><li><a href="#work">Work</a></li><li><a href="#testimonials">Testimonials</a></li><li><a href="#experience">Experience</a></li><li><a href="#skills">Skills</a></li><li><a href="#contact">Contact</a></li>
+  </ul>
+  <a class="btn primary cta" href="#contact">Get in Touch</a>
+  <button class="btn" id="menu" aria-expanded="false" aria-controls="links">☰ Menu</button>
+ </nav>
+</header>
+
+<main id="top">
+<div class="herowrap">
+<svg class="art" viewBox="0 0 1200 600" preserveAspectRatio="xMidYMid slice" aria-hidden="true" fill="none" stroke="#2563EB" stroke-width="2">
+ <defs><pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.5" fill="#2563EB" stroke="none"/></pattern></defs>
+ <rect width="1200" height="600" fill="url(#dots)" stroke="none" opacity=".5"/>
+ <g transform="rotate(-6 250 180)" class="f1"><rect x="60" y="60" width="400" height="260" rx="16"/><path d="M60 100H460M90 140H260M90 165H220M90 200h80v30H90zM290 130h140v110H290zM90 260h100v40H90zM205 260h100v40H205z"/></g>
+ <g transform="rotate(8 990 270)" class="f2"><rect x="900" y="60" width="190" height="390" rx="30"/><path d="M960 80h70M920 120h150v110H920zM920 255h150M920 280h100M920 320h70v70h-70zM1000 320h70v70h-70zM940 410h110"/></g>
+ <path class="flow" d="M420 480C520 380 640 580 760 470S920 520 980 490"/><path class="f3" d="M412 472h16v16h-16zM752 462h16v16h-16zM600 90l60 22-26 9-9 26z"/>
+ <circle class="f2" cx="520" cy="480" r="6"/><circle class="f1" cx="800" cy="110" r="44"/><circle class="f3" cx="830" cy="110" r="44"/>
+</svg>
+<div class="wrap hero" id="about">
+ <p class="badge">Available for UI/UX &amp; Product Design Roles</p>
+ <h1>Creative UI/UX Designer <span>Turning Ideas Into Intuitive Digital Experiences.</span></h1>
+ <p class="lead">I’m Salman, a UI/UX Designer with a background in Graphic Design, working across web and mobile experiences. I turn ideas, user needs, and complex requirements into intuitive user flows, thoughtful wireframes, consistent design systems, and polished interfaces that balance usability with visual clarity.</p>
+ <div class="actions">
+  <a class="btn primary" href="#work">View Selected Work</a>
+  <!-- REPLACE: put resume.pdf in the same folder as this file -->
+  <a class="btn" href="resume.pdf" download>Download Resume</a>
+  <a class="btn ico" href="https://www.linkedin.com/in/salmanahmedsaeed" target="_blank" rel="noopener"><img src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/linkedin/linkedin-original.svg" alt="LinkedIn" width="22" height="22" onerror="this.replaceWith(this.alt)"></a>
+ </div>
+</div>
+</div>
+
+<section id="work"><div class="wrap">
+ <div class="head"><h2>Selected <span>Work</span></h2><p>A few recent projects, from research and flows to final interface. Click any project to explore the full design.</p></div>
+ <div class="grid">
+  <article class="card">
+   <button class="preview" data-title="Pulse Analytics" aria-label="View full page: Pulse Analytics">
+    <!-- REPLACE src with your tall export, e.g. images/project-1.webp. For 2x exports set data-scale="2" -->
+    <img src="" data-scale="1" alt="Pulse Analytics full page design" decoding="async"><span class="pill">Click to view full page</span>
+   </button>
+   <h3>Pulse Analytics</h3><p>A dashboard redesign that puts the day’s key decisions on one screen.</p>
+   <ul class="tags"><li>SaaS Dashboard</li><li>Product Design</li><li>Web</li></ul>
+  </article>
+  <article class="card">
+   <button class="preview" data-title="Harbor Banking" aria-label="View full page: Harbor Banking">
+    <!-- REPLACE src with your tall export, e.g. images/project-2.webp. For 2x exports set data-scale="2" -->
+    <img src="" data-scale="1" alt="Harbor Banking full page design" decoding="async"><span class="pill">Click to view full page</span>
+   </button>
+   <h3>Harbor Banking</h3><p>A calmer onboarding flow that explains each step before asking for details.</p>
+   <ul class="tags"><li>Fintech</li><li>UX Research</li><li>Mobile &amp; Web</li></ul>
+  </article>
+  <article class="card">
+   <button class="preview" data-title="Fieldnote Workspace" aria-label="View full page: Fieldnote Workspace">
+    <!-- REPLACE src with your tall export, e.g. images/project-3.webp. For 2x exports set data-scale="2" -->
+    <img src="" data-scale="1" alt="Fieldnote Workspace full page design" decoding="async"><span class="pill">Click to view full page</span>
+   </button>
+   <h3>Fieldnote Workspace</h3><p>A shared research hub that helps teams find and reuse customer insights.</p>
+   <ul class="tags"><li>Web App</li><li>Design System</li><li>UI/UX</li></ul>
+  </article>
+  <article class="card">
+   <button class="preview" data-title="Verde Market" aria-label="View full page: Verde Market">
+    <!-- REPLACE src with your tall export, e.g. images/project-4.webp. For 2x exports set data-scale="2" -->
+    <img src="" data-scale="1" alt="Verde Market full page design" decoding="async"><span class="pill">Click to view full page</span>
+   </button>
+   <h3>Verde Market</h3><p>A responsive storefront with simpler browsing and a shorter checkout.</p>
+   <ul class="tags"><li>E-commerce</li><li>Responsive Web</li><li>UI Design</li></ul>
+  </article>
+ </div>
+</div></section>
+
+<section id="testimonials" class="soft"><div class="wrap">
+ <div class="head"><h2>Client <span>Testimonials</span></h2><p>Feedback from a client I’ve worked with.</p></div>
+ <div class="quotes one">
+   <figure class="quote"><blockquote><p>We’re very happy with the work delivered — everything was done professionally with great communication and timely revisions. Looking forward to working together again in the future!</p></blockquote><figcaption><span class="av" aria-hidden="true">HS</span><span><strong>Huzaifa Shaikh</strong><small>Sr. Software Engineer, Botza AI</small></span></figcaption></figure>
+ </div>
+</div></section>
+
+<section id="experience"><div class="wrap">
+ <div class="head"><h2>Work <span>Experience</span></h2><p>Where I’ve worked, what I owned and the results I helped deliver.</p></div>
+  <div class="row"><p>April 2026 – Present</p><div><h3>Graphic &amp; UI/UX Designer</h3><p class="co">Publishers Hub · Karachi, Pakistan</p><ul><li>Design user interfaces with a focus on usability, visual clarity, and consistency.</li><li>Create wireframes and interactive prototypes to communicate design concepts.</li><li>Conduct user research to understand user needs and design challenges.</li><li>Contribute to design systems and reusable UI components.</li><li>Develop graphic assets and refine user flows and layouts.</li><li>Collaborate with team members to deliver effective design solutions.</li></ul></div></div>
+ <div class="row"><p>December 2024 – April 2026</p><div><h3>Graphic &amp; UI/UX Designer</h3><p class="co">Pie Solution · Karachi, Pakistan</p><ul><li>Designed user interfaces for websites and digital platforms.</li><li>Created wireframes and prototypes to explore and present design ideas.</li><li>Developed visual assets and graphics for digital platforms.</li><li>Improved layouts, usability, and overall user experience.</li><li>Collaborated with development and marketing teams to meet project requirements.</li><li>Maintained visual consistency across different design projects.</li></ul></div></div>
+ <div class="row"><p>February 2024 – December 2024</p><div><h3>Graphic Designer</h3><p class="co">MetaClock Solutions · Karachi, Pakistan</p><ul><li>Created visual designs for digital platforms and marketing materials.</li><li>Designed graphics and creative assets according to project requirements.</li><li>Worked on typography, layouts, colors, and visual compositions.</li><li>Maintained consistent visual communication across projects.</li><li>Collaborated with team members to deliver design solutions.</li></ul></div></div>
+</div></section>
+
+<section id="education" class="soft"><div class="wrap two">
+ <div>
+  <div class="head sm"><h2>My <span>Education</span></h2><p>The academic foundation behind my design practice.</p></div>
+  <div class="item"><h3>Bachelor of Science in Business &amp; Information Technology (BBIT)</h3><p class="co">Virtual University of Pakistan · Karachi, Pakistan · 2026 – Present</p><ul><li>Developing knowledge of business management, IT, and digital technologies to create better digital solutions.</li><li>Learning to combine business understanding with UI/UX skills to design user-friendly and effective digital experiences.</li></ul></div>
+  <div class="item"><h3>Intermediate – Pre-Engineering</h3><p class="co">PECHS Education Foundation Government Science Degree College · Karachi, Pakistan · 2022 – 2024</p></div>
+  <div class="item"><h3>Matriculation – Science</h3><p class="co">Shah Grammer High School · Karachi, Pakistan · 2020 – 2022</p></div>
+ </div>
+ <div>
+  <div class="head sm"><h2>My <span>Certifications</span></h2><p>Ongoing learning to keep my skills current.</p></div>
+  <div class="item"><h3>Certified Graphic &amp; UI/UX Designer</h3><p class="co">Jawan Pakistan · 2024</p></div>
+ </div>
+</div></section>
+
+<section id="skills"><div class="wrap">
+ <div class="head"><h2>Skills <span>&amp; Tools</span></h2><p>The methods and software I use to take a product from idea to handoff.</p></div>
+ <div class="two">
+  <div><h3>Design &amp; UX</h3><ul class="tags"><li>UI Design</li><li>UX Design</li><li>User-Centered Design</li><li>Wireframing</li><li>Prototyping</li><li>User Research</li><li>Design Systems</li><li>User Flows</li><li>Visual Design</li></ul></div>
+  <div><h3>Software &amp; Tools</h3><ul class="icons"><li tabindex="0" data-name="Figma"><img loading="lazy" decoding="async" src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/figma/figma-original.svg" alt="Figma" width="36" height="36" onerror="this.replaceWith(this.alt)"></li><li tabindex="0" data-name="Framer"><img loading="lazy" decoding="async" src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/framer.svg" alt="Framer" width="36" height="36" onerror="this.replaceWith(this.alt)"></li><li tabindex="0" data-name="Webflow"><img loading="lazy" decoding="async" src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/webflow/webflow-original.svg" alt="Webflow" width="36" height="36" onerror="this.replaceWith(this.alt)"></li><li tabindex="0" data-name="Adobe XD"><img loading="lazy" decoding="async" src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/xd/xd-plain.svg" alt="Adobe XD" width="36" height="36" onerror="this.replaceWith(this.alt)"></li><li tabindex="0" data-name="Adobe Photoshop"><img loading="lazy" decoding="async" src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/photoshop/photoshop-original.svg" alt="Adobe Photoshop" width="36" height="36" onerror="this.replaceWith(this.alt)"></li><li tabindex="0" data-name="Adobe Illustrator"><img loading="lazy" decoding="async" src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/illustrator/illustrator-plain.svg" alt="Adobe Illustrator" width="36" height="36" onerror="this.replaceWith(this.alt)"></li><li tabindex="0" data-name="Notion"><img loading="lazy" decoding="async" src="https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/notion/notion-original.svg" alt="Notion" width="36" height="36" onerror="this.replaceWith(this.alt)"></li><li tabindex="0" data-name="AI Prototyping &amp; Front-End Tools"><svg role="img" aria-label="AI Prototyping and Front-End Tools" width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#2563EB" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M12 8l1.2 2.8L16 12l-2.8 1.2L12 16l-1.2-2.8L8 12l2.8-1.2z"/></svg></li></ul></div>
+ </div>
+</div></section>
+
+<section id="contact" class="wrap" style="padding-top:0">
+ <div class="contact">
+  <div>
+   <h2>Let’s Build Something People Remember.</h2>
+   <p>Tell me about the role or project and where you’re stuck.</p>
+   <p class="email" id="email">salmanahmedsaeed07@gmail.com</p>
+   <button class="btn" id="copy">Copy Email</button>
+  </div>
+  <form id="form">
+   <label>Name<input name="name" autocomplete="name" required></label>
+   <label>Email<input name="email" type="email" autocomplete="email" required></label>
+   <label>Message<textarea name="message" rows="4" required></textarea></label>
+   <button class="btn primary">Open Email Draft</button>
+  </form>
+ </div>
+</section>
+</main>
+
+<footer class="wrap">
+ <p>© <span id="year"></span> Salman Ahmed</p>
+ <div class="social"><a href="https://www.linkedin.com/in/salmanahmedsaeed" target="_blank" rel="noopener">LinkedIn</a><a href="resume.pdf" download>Resume</a></div>
+</footer>
+
+<div class="box" id="box" role="dialog" aria-modal="true" aria-labelledby="boxTitle" hidden>
+ <div class="bar"><h4 id="boxTitle"></h4><button class="btn" id="zoom"></button><button class="btn" id="close" aria-label="Close">×</button></div>
+ <div class="scroll" id="scroll" tabindex="0"><img id="full" src="" alt=""></div>
+</div>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+const $ = id => document.getElementById(id);
+
+// Placeholder screenshots. Used only while an image's src is empty.
+function placeholder(color, tint, title) {
+  const r = (x,y,w,h,f,rx=12) => `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${rx}" fill="${f}"/>`;
+  const t = (x,y,s,f,text) => `<text x="${x}" y="${y}" font-family="sans-serif" font-size="${s}" font-weight="700" fill="${f}">${text}</text>`;
+  let s = r(0,0,1440,3200,'#fff',0) + t(80,66,28,'#111827',title) + r(1220,36,140,44,color,22)
+    + r(0,120,1440,720,tint,0) + t(80,330,72,'#111827',title) + r(80,380,520,18,'#9CA3AF') + r(80,420,420,18,'#9CA3AF') + r(80,490,200,60,color,30)
+    + r(760,220,600,520,'#fff',24) + r(800,260,520,220,color) + r(800,510,250,190,tint) + r(1070,510,250,190,tint)
+    + t(80,960,44,'#111827','Features');
+  [80,520,960].forEach(x => s += r(x,1010,400,360,'#F3F4F6',20) + r(x+32,1042,64,64,color) + r(x+32,1150,260,22,'#374151') + r(x+32,1200,330,14,'#9CA3AF') + r(x+32,1232,290,14,'#9CA3AF'));
+  s += r(80,1460,1280,640,'#111827',24) + t(140,1560,44,'#fff','Overview');
+  [260,400,320,450,370,480].forEach((h,i) => s += r(160+i*195,2040-h,110,h,color));
+  [2200,2480].forEach(y => s += r(80,y,620,240,tint,20) + r(760,y+50,440,28,'#374151') + r(760,y+110,560,14,'#9CA3AF') + r(760,y+145,500,14,'#9CA3AF'));
+  s += r(80,2780,1280,240,color,24) + t(140,2920,48,'#fff','Get started today') + r(0,3060,1440,140,'#111827',0) + t(80,3140,24,'#fff','Footer');
+  return 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="3200" viewBox="0 0 1440 3200">${s}</svg>`);
+}
+const themes = [['#4F46E5','#EEF2FF'],['#0F766E','#ECFDF5'],['#C2410C','#FFF7ED'],['#15803D','#F0FDF4']];
+const previews = [...document.querySelectorAll('.preview')];
+previews.forEach((p, i) => {
+  const img = p.querySelector('img');
+  if (!img.getAttribute('src')) img.src = placeholder(...themes[i % 4], p.dataset.title);
+});
+
+// Lightbox
+const box = $('box'), full = $('full'), zoom = $('zoom');
+const background = document.querySelectorAll('header, main, footer');
+let actual = false, opener, scale = 1;
+
+function size() {
+  full.style.width = actual ? full.naturalWidth / scale + 'px' : '';
+  full.style.maxWidth = actual ? 'none' : '';
+  zoom.textContent = actual ? 'Fit to Screen' : '100% Actual Size';
+}
+function open(p) {
+  const img = p.querySelector('img');
+  opener = p; actual = false; scale = Number(img.dataset.scale) || 1;
+  full.src = img.src; full.alt = img.alt;
+  $('boxTitle').textContent = p.dataset.title;
+  size();
+  box.hidden = false;
+  document.body.style.overflow = 'hidden';
+  background.forEach(el => el.inert = true);
+  $('scroll').scrollTo(0, 0);
+  $('close').focus();
+}
+function close() {
+  box.hidden = true;
+  document.body.style.overflow = '';
+  background.forEach(el => el.inert = false);
+  opener.focus({ preventScroll: true });
+}
+previews.forEach(p => p.onclick = () => open(p));
+zoom.onclick = () => { actual = !actual; size(); };
+$('close').onclick = close;
+$('scroll').onclick = e => { if (e.target === $('scroll')) close(); };
+addEventListener('keydown', e => { if (e.key === 'Escape' && !box.hidden) close(); });
+
+// Mobile menu
+const menu = $('menu'), links = $('links');
+function setMenu(on) { links.classList.toggle('open', on); menu.setAttribute('aria-expanded', on); }
+menu.onclick = () => setMenu(!links.classList.contains('open'));
+links.onclick = e => { if (e.target.closest('a')) setMenu(false); };
+
+// Highlight the section in view
+const spy = new IntersectionObserver(entries => entries.forEach(en => {
+  const a = links.querySelector(`a[href="#${en.target.id}"]`);
+  if (en.isIntersecting) { links.querySelectorAll('a').forEach(x => x.classList.remove('active')); if (a) a.classList.add('active'); }
+}), { rootMargin: '-40% 0px -55% 0px' });
+['about','work','testimonials','experience','skills','contact'].forEach(id => spy.observe($(id)));
+
+// Copy email and toast
+let timer;
+function toast(msg) {
+  $('toast').textContent = msg; $('toast').classList.add('show');
+  clearTimeout(timer); timer = setTimeout(() => $('toast').classList.remove('show'), 2200);
+}
+$('copy').onclick = async () => {
+  const email = $('email').textContent.trim();
+  try { await navigator.clipboard.writeText(email); toast('Copied!'); }
+  catch { getSelection().selectAllChildren($('email')); toast(document.execCommand('copy') ? 'Copied!' : 'Press Ctrl/Cmd + C to copy'); }
+};
+
+// The form opens the visitor's email app. For direct delivery, connect a form service.
+$('form').onsubmit = e => {
+  e.preventDefault();
+  const d = new FormData(e.target);
+  location.href = `mailto:${$('email').textContent.trim()}?subject=${encodeURIComponent('Portfolio enquiry from ' + d.get('name'))}&body=${encodeURIComponent(d.get('message') + '\n\nReply to: ' + d.get('email'))}`;
+};
+$('year').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
